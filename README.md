@@ -1,6 +1,6 @@
 # Welcome to NetRec!
 ---
-NetRec is a RecRoom server software made by Jacob RR!
+NetRec is a RecRoom server software made by Coach (me) RR!
 
 ### Branches
  - Master / main
